@@ -166,6 +166,7 @@ Görevi, kodun içine bakmadan yalnızca G1–G5 gereksinimlerinden test durumla
 - #6 Karar tablosu 1 (kupon ve indirim): koşulları ve eylemleri belirlemek, önce tam tabloyu sonra sadeleştirilmiş tabloyu çıkarmak, hangi sütunların neden birleştirildiğini açıklamak.
 - #7 Karar tablosu 2 (kargo): aynı adımlar kargo kuralları için.
 - Çıkan test durumlarını (TD-xx) beyaz kutu sorumlusuna pytest'e çevrilmesi için iletmek.
+- #18 Testler çalıştıktan sonra değerlendirmedeki kara kutu katkı tablosunu doldurmak (→ `docs/07_hata_raporlari.md` 7.2.1); canlı görev, sunum ve savunma için hazırlanmak (→ `docs/hazirlik_kara_kutu.md`, rapora girmez).
 
 ### Beyaz kutu ve otomasyon sorumlusu — @elanur-kilic
 

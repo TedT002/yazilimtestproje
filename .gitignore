@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# coverage ara dosyaları (HTML çıktısı kapsama/ altında teslim edilir)
+.coverage
+.coverage.*
+htmlcov/
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Derlenen teslim paketi
+*.zip

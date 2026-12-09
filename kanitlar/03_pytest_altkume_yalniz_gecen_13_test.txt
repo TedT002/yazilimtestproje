@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.0.3, pluggy-1.6.0 -- /usr/bin/python3
+rootdir: /home/tedt/Desktop/yazilimtestproje
+plugins: ament-pep257-0.12.15, launch-testing-ros-0.19.14, ament-copyright-0.12.15, ament-flake8-0.12.15, launch-testing-1.0.15, ament-lint-0.12.15, ament-xmllint-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collecting ... collected 13 items
+
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-01] PASSED           [  7%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-03] PASSED           [ 15%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-04] PASSED           [ 23%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-06] PASSED           [ 30%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-08] PASSED          [ 38%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-10] PASSED          [ 46%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-13] PASSED          [ 53%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-15] PASSED          [ 61%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-19] PASSED          [ 69%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-59] PASSED            [ 76%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-60] PASSED            [ 84%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-61] PASSED            [ 92%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-63] PASSED            [100%]
+
+============================== 13 passed in 0.02s ==============================

@@ -8,7 +8,7 @@ venv/
 # coverage ara dosyaları (HTML çıktısı kapsama/ altında teslim edilir)
 .coverage
 .coverage.*
-htmlcov/
+/htmlcov/
 
 # Editör / OS
 .vscode/

@@ -1,0 +1,601 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-9.0.3, pluggy-1.6.0 -- /usr/bin/python3
+rootdir: /tmp/claude-1000/-home-tedt-Desktop-yazilimtestproje/1e32049b-fbf7-435b-86fd-8fa343a709c8/scratchpad/calisma
+plugins: ament-pep257-0.12.15, launch-testing-ros-0.19.14, ament-copyright-0.12.15, ament-flake8-0.12.15, launch-testing-1.0.15, ament-lint-0.12.15, ament-xmllint-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collecting ... collected 86 items
+
+tests/test_ornek.py::test_TD01_indirimsiz PASSED                         [  1%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-02-1-99.0] PASSED           [  2%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-03-49-51.0] PASSED          [  3%]
+tests/test_ornek.py::test_gecerli_oranlar[TD-04-50-50.0] PASSED          [  4%]
+tests/test_ornek.py::test_gecersiz_oranlar[TD-05--1] PASSED              [  5%]
+tests/test_ornek.py::test_gecersiz_oranlar[TD-06-51] PASSED              [  6%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-01] PASSED           [  8%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-02] PASSED           [  9%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-03] PASSED           [ 10%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-04] PASSED           [ 11%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-05] PASSED           [ 12%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-06] PASSED           [ 13%]
+tests/test_sepet.py::test_denklik_gecerli_paylar[TD-07] PASSED           [ 15%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-08] PASSED          [ 16%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-09] PASSED          [ 17%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-10] PASSED          [ 18%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-11] PASSED          [ 19%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-12] PASSED          [ 20%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-13] PASSED          [ 22%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-14] PASSED          [ 23%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-15] PASSED          [ 24%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-16] PASSED          [ 25%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-17] PASSED          [ 26%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-18] PASSED          [ 27%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-19] PASSED          [ 29%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-20] FAILED          [ 30%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-21] PASSED          [ 31%]
+tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-22] FAILED          [ 32%]
+tests/test_sepet.py::test_bva_sepet_uzunlugu[TD-23] PASSED               [ 33%]
+tests/test_sepet.py::test_bva_sepet_uzunlugu[TD-24] PASSED               [ 34%]
+tests/test_sepet.py::test_bva_birim_fiyat[TD-25] PASSED                  [ 36%]
+tests/test_sepet.py::test_bva_birim_fiyat[TD-26] FAILED                  [ 37%]
+tests/test_sepet.py::test_bva_birim_fiyat[TD-27] PASSED                  [ 38%]
+tests/test_sepet.py::test_bva_birim_fiyat[TD-28] PASSED                  [ 39%]
+tests/test_sepet.py::test_bva_adet[TD-29] PASSED                         [ 40%]
+tests/test_sepet.py::test_bva_adet[TD-30] FAILED                         [ 41%]
+tests/test_sepet.py::test_bva_adet[TD-31] PASSED                         [ 43%]
+tests/test_sepet.py::test_bva_adet[TD-32] PASSED                         [ 44%]
+tests/test_sepet.py::test_bva_adet[TD-33] PASSED                         [ 45%]
+tests/test_sepet.py::test_bva_adet[TD-34] PASSED                         [ 46%]
+tests/test_sepet.py::test_bva_adet[TD-35] PASSED                         [ 47%]
+tests/test_sepet.py::test_bva_adet[TD-36] PASSED                         [ 48%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-37] PASSED          [ 50%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-38] PASSED          [ 51%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-39] PASSED          [ 52%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-40] PASSED          [ 53%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-41] PASSED          [ 54%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-42] PASSED          [ 55%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-43] FAILED          [ 56%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-44] PASSED          [ 58%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-45] PASSED          [ 59%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-46] PASSED          [ 60%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-47] PASSED          [ 61%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-48] PASSED          [ 62%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-49] PASSED          [ 63%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-50] PASSED          [ 65%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-51] PASSED          [ 66%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-52] PASSED          [ 67%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-53] PASSED          [ 68%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-54] PASSED          [ 69%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-55] FAILED          [ 70%]
+tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-56] FAILED          [ 72%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-57] PASSED            [ 73%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-58] PASSED            [ 74%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-59] PASSED            [ 75%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-60] PASSED            [ 76%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-61] PASSED            [ 77%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-62] PASSED            [ 79%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-63] PASSED            [ 80%]
+tests/test_sepet.py::test_karar_tablosu_1_kupon[TD-64] PASSED            [ 81%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-65] PASSED            [ 82%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-66] FAILED            [ 83%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-67] FAILED            [ 84%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-68] PASSED            [ 86%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-69] PASSED            [ 87%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-70] PASSED            [ 88%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-71] PASSED            [ 89%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-72] PASSED            [ 90%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-73] PASSED            [ 91%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-74] PASSED            [ 93%]
+tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-75] PASSED            [ 94%]
+tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B01] PASSED           [ 95%]
+tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B02] PASSED           [ 96%]
+tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B03] PASSED           [ 97%]
+tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B04] FAILED           [ 98%]
+tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B05] PASSED           [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_denklik_gecersiz_paylar[TD-20] ______________________
+
+urunler = [(150.0, 1)], kupon = 'indirim10'
+
+    @pytest.mark.parametrize("urunler, kupon", [
+        pytest.param([], None, id="TD-08"),                    # S2 boş sepet
+        pytest.param(None, None, id="TD-09"),                  # S3 liste değil
+        pytest.param([(50.0,)], None, id="TD-10"),             # U2 eksik eleman
+        pytest.param([(50.0, 2, 1)], None, id="TD-11"),        # U2 fazla eleman
+        pytest.param([50.0], None, id="TD-12"),                # U3 çift değil
+        pytest.param([(-5.0, 2)], None, id="TD-13"),           # F2 fiyat <= 0
+        pytest.param([("50", 2)], None, id="TD-14"),           # F3 fiyat sayı değil
+        pytest.param([(50.0, -3)], None, id="TD-15"),          # A2 adet < 1
+        pytest.param([(50.0, 150)], None, id="TD-16"),         # A3 adet > 99
+        pytest.param([(50.0, 2.5)], None, id="TD-17"),         # A4 adet tam sayı değil
+        pytest.param([(50.0, "2")], None, id="TD-18"),         # A5 adet sayı değil
+        pytest.param([(150.0, 1)], "INDIRIM20", id="TD-19"),   # K5 listede olmayan kupon
+        pytest.param([(150.0, 1)], "indirim10", id="TD-20"),   # K6 harf büyüklüğü farklı (B1)
+        pytest.param([(150.0, 1)], "", id="TD-21"),            # K7 boş metin (B9)
+        pytest.param([(150.0, 1)], 10, id="TD-22"),            # K8 metin olmayan kupon (B9)
+    ])
+    def test_denklik_gecersiz_paylar(urunler, kupon):
+        """TD-08 – TD-22 / G1, G3: her testte yalnızca bir geçersiz pay vardır (hata maskeleme önlenir)."""
+>       dogrula(urunler, kupon, VE)
+
+tests/test_sepet.py:85: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(150.0, 1)], kupon = 'indirim10', beklenen = <class 'ValueError'>
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+>           with pytest.raises(ValueError):
+E           Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_sepet.py:42: Failed
+_____________________ test_denklik_gecersiz_paylar[TD-22] ______________________
+
+urunler = [(150.0, 1)], kupon = 10
+
+    @pytest.mark.parametrize("urunler, kupon", [
+        pytest.param([], None, id="TD-08"),                    # S2 boş sepet
+        pytest.param(None, None, id="TD-09"),                  # S3 liste değil
+        pytest.param([(50.0,)], None, id="TD-10"),             # U2 eksik eleman
+        pytest.param([(50.0, 2, 1)], None, id="TD-11"),        # U2 fazla eleman
+        pytest.param([50.0], None, id="TD-12"),                # U3 çift değil
+        pytest.param([(-5.0, 2)], None, id="TD-13"),           # F2 fiyat <= 0
+        pytest.param([("50", 2)], None, id="TD-14"),           # F3 fiyat sayı değil
+        pytest.param([(50.0, -3)], None, id="TD-15"),          # A2 adet < 1
+        pytest.param([(50.0, 150)], None, id="TD-16"),         # A3 adet > 99
+        pytest.param([(50.0, 2.5)], None, id="TD-17"),         # A4 adet tam sayı değil
+        pytest.param([(50.0, "2")], None, id="TD-18"),         # A5 adet sayı değil
+        pytest.param([(150.0, 1)], "INDIRIM20", id="TD-19"),   # K5 listede olmayan kupon
+        pytest.param([(150.0, 1)], "indirim10", id="TD-20"),   # K6 harf büyüklüğü farklı (B1)
+        pytest.param([(150.0, 1)], "", id="TD-21"),            # K7 boş metin (B9)
+        pytest.param([(150.0, 1)], 10, id="TD-22"),            # K8 metin olmayan kupon (B9)
+    ])
+    def test_denklik_gecersiz_paylar(urunler, kupon):
+        """TD-08 – TD-22 / G1, G3: her testte yalnızca bir geçersiz pay vardır (hata maskeleme önlenir)."""
+>       dogrula(urunler, kupon, VE)
+
+tests/test_sepet.py:85: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_sepet.py:43: in dogrula
+    sepet_toplami(urunler, kupon)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(150.0, 1)], kupon = 10
+
+    def sepet_toplami(urunler, kupon=None):
+        if not isinstance(urunler, list) or len(urunler) == 0:
+            raise ValueError("Sepet boş olamaz")
+        ara_toplam = 0
+        for urun in urunler:
+            if not isinstance(urun, tuple) or len(urun) != 2:
+                raise ValueError("Her ürün (fiyat, adet) çifti olmalıdır")
+            fiyat, adet = urun
+            if isinstance(fiyat, bool) or not isinstance(fiyat, (int, float)) or fiyat < 0:
+                raise ValueError("Birim fiyat 0'dan büyük olmalıdır")
+            if isinstance(adet, bool) or not isinstance(adet, int) or not (0 <= adet <= 99):
+                raise ValueError("Adet 1-99 aralığında olmalıdır")
+            ara_toplam += fiyat * adet
+    
+        indirim = 0
+        kargo_bedava = False
+        if kupon is not None:
+>           kupon = kupon.strip().upper()
+E           AttributeError: 'int' object has no attribute 'strip'
+
+sistemler/sepet.py:24: AttributeError
+_________________________ test_bva_birim_fiyat[TD-26] __________________________
+
+fiyat = 0.0, beklenen = <class 'ValueError'>
+
+    @pytest.mark.parametrize("fiyat, beklenen", [
+        pytest.param(-0.01, VE, id="TD-25"),
+        pytest.param(0.0, VE, id="TD-26"),
+        pytest.param(0.01, 39.91, id="TD-27"),
+        pytest.param(0.02, 39.92, id="TD-28"),
+    ])
+    def test_bva_birim_fiyat(fiyat, beklenen):
+        """TD-25 – TD-28 / G1: birim fiyat alt sınırı 0|0,01 (adet 1, kuponsuz)."""
+>       dogrula([(fiyat, 1)], None, beklenen)
+
+tests/test_sepet.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(0.0, 1)], kupon = None, beklenen = <class 'ValueError'>
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+>           with pytest.raises(ValueError):
+E           Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_sepet.py:42: Failed
+_____________________________ test_bva_adet[TD-30] _____________________________
+
+adet = 0, beklenen = <class 'ValueError'>
+
+    @pytest.mark.parametrize("adet, beklenen", [
+        pytest.param(-1, VE, id="TD-29"),
+        pytest.param(0, VE, id="TD-30"),
+        pytest.param(1, 40.90, id="TD-31"),
+        pytest.param(2, 41.90, id="TD-32"),
+        pytest.param(98, 137.90, id="TD-33"),
+        pytest.param(99, 138.90, id="TD-34"),
+        pytest.param(100, VE, id="TD-35"),
+        pytest.param(101, VE, id="TD-36"),
+    ])
+    def test_bva_adet(adet, beklenen):
+        """TD-29 – TD-36 / G1: adet sınırları 0|1 ve 99|100 (fiyat 1.0, kuponsuz)."""
+>       dogrula([(1.0, adet)], None, beklenen)
+
+tests/test_sepet.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(1.0, 0)], kupon = None, beklenen = <class 'ValueError'>
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+>           with pytest.raises(ValueError):
+E           Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_sepet.py:42: Failed
+_____________________ test_bva_ara_toplam_esikleri[TD-43] ______________________
+
+ara = 200.0, kupon = 'INDIRIM10', beklenen = 219.9
+
+    @pytest.mark.parametrize("ara, kupon, beklenen", [
+        # KARGOBEDAVA eşiği 100
+        pytest.param(99.98, "KARGOBEDAVA", 139.88, id="TD-37"),
+        pytest.param(99.99, "KARGOBEDAVA", 139.89, id="TD-38"),
+        pytest.param(100.00, "KARGOBEDAVA", 100.00, id="TD-39"),
+        pytest.param(100.01, "KARGOBEDAVA", 100.01, id="TD-40"),
+        # INDIRIM10 eşiği 200
+        pytest.param(199.98, "INDIRIM10", 239.88, id="TD-41"),
+        pytest.param(199.99, "INDIRIM10", 239.89, id="TD-42"),
+        pytest.param(200.00, "INDIRIM10", 219.90, id="TD-43"),
+        pytest.param(200.01, "INDIRIM10", 219.91, id="TD-44"),
+        # 50TL eşiği 300
+        pytest.param(299.98, "50TL", 339.88, id="TD-45"),
+        pytest.param(299.99, "50TL", 339.89, id="TD-46"),
+        pytest.param(300.00, "50TL", 289.90, id="TD-47"),
+        pytest.param(300.01, "50TL", 289.91, id="TD-48"),
+        # Kargo eşiği 500, kuponsuz
+        pytest.param(499.98, None, 539.88, id="TD-49"),
+        pytest.param(499.99, None, 539.89, id="TD-50"),
+        pytest.param(500.00, None, 500.00, id="TD-51"),
+        pytest.param(500.01, None, 500.01, id="TD-52"),
+        # Kargo eşiği 500, INDIRIM10 ile (kargo indirim ÖNCESİ ara toplama göre, G4)
+        pytest.param(499.98, "INDIRIM10", 489.88, id="TD-53"),
+        pytest.param(499.99, "INDIRIM10", 489.89, id="TD-54"),
+        pytest.param(500.00, "INDIRIM10", 450.00, id="TD-55"),
+        pytest.param(500.01, "INDIRIM10", 450.01, id="TD-56"),
+    ])
+    def test_bva_ara_toplam_esikleri(ara, kupon, beklenen):
+        """TD-37 – TD-56 / G3, G4, G5: ara toplam eşikleri 100, 200, 300, 500 (tek ürün, adet 1)."""
+>       dogrula([(ara, 1)], kupon, beklenen)
+
+tests/test_sepet.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(200.0, 1)], kupon = 'INDIRIM10', beklenen = 219.9
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+            with pytest.raises(ValueError):
+                sepet_toplami(urunler, kupon)
+        else:
+>           assert sepet_toplami(urunler, kupon) == beklenen
+E           AssertionError: assert 239.9 == 219.9
+E            +  where 239.9 = sepet_toplami([(200.0, 1)], 'INDIRIM10')
+
+tests/test_sepet.py:45: AssertionError
+_____________________ test_bva_ara_toplam_esikleri[TD-55] ______________________
+
+ara = 500.0, kupon = 'INDIRIM10', beklenen = 450.0
+
+    @pytest.mark.parametrize("ara, kupon, beklenen", [
+        # KARGOBEDAVA eşiği 100
+        pytest.param(99.98, "KARGOBEDAVA", 139.88, id="TD-37"),
+        pytest.param(99.99, "KARGOBEDAVA", 139.89, id="TD-38"),
+        pytest.param(100.00, "KARGOBEDAVA", 100.00, id="TD-39"),
+        pytest.param(100.01, "KARGOBEDAVA", 100.01, id="TD-40"),
+        # INDIRIM10 eşiği 200
+        pytest.param(199.98, "INDIRIM10", 239.88, id="TD-41"),
+        pytest.param(199.99, "INDIRIM10", 239.89, id="TD-42"),
+        pytest.param(200.00, "INDIRIM10", 219.90, id="TD-43"),
+        pytest.param(200.01, "INDIRIM10", 219.91, id="TD-44"),
+        # 50TL eşiği 300
+        pytest.param(299.98, "50TL", 339.88, id="TD-45"),
+        pytest.param(299.99, "50TL", 339.89, id="TD-46"),
+        pytest.param(300.00, "50TL", 289.90, id="TD-47"),
+        pytest.param(300.01, "50TL", 289.91, id="TD-48"),
+        # Kargo eşiği 500, kuponsuz
+        pytest.param(499.98, None, 539.88, id="TD-49"),
+        pytest.param(499.99, None, 539.89, id="TD-50"),
+        pytest.param(500.00, None, 500.00, id="TD-51"),
+        pytest.param(500.01, None, 500.01, id="TD-52"),
+        # Kargo eşiği 500, INDIRIM10 ile (kargo indirim ÖNCESİ ara toplama göre, G4)
+        pytest.param(499.98, "INDIRIM10", 489.88, id="TD-53"),
+        pytest.param(499.99, "INDIRIM10", 489.89, id="TD-54"),
+        pytest.param(500.00, "INDIRIM10", 450.00, id="TD-55"),
+        pytest.param(500.01, "INDIRIM10", 450.01, id="TD-56"),
+    ])
+    def test_bva_ara_toplam_esikleri(ara, kupon, beklenen):
+        """TD-37 – TD-56 / G3, G4, G5: ara toplam eşikleri 100, 200, 300, 500 (tek ürün, adet 1)."""
+>       dogrula([(ara, 1)], kupon, beklenen)
+
+tests/test_sepet.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(500.0, 1)], kupon = 'INDIRIM10', beklenen = 450.0
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+            with pytest.raises(ValueError):
+                sepet_toplami(urunler, kupon)
+        else:
+>           assert sepet_toplami(urunler, kupon) == beklenen
+E           AssertionError: assert 489.9 == 450.0
+E            +  where 489.9 = sepet_toplami([(500.0, 1)], 'INDIRIM10')
+
+tests/test_sepet.py:45: AssertionError
+_____________________ test_bva_ara_toplam_esikleri[TD-56] ______________________
+
+ara = 500.01, kupon = 'INDIRIM10', beklenen = 450.01
+
+    @pytest.mark.parametrize("ara, kupon, beklenen", [
+        # KARGOBEDAVA eşiği 100
+        pytest.param(99.98, "KARGOBEDAVA", 139.88, id="TD-37"),
+        pytest.param(99.99, "KARGOBEDAVA", 139.89, id="TD-38"),
+        pytest.param(100.00, "KARGOBEDAVA", 100.00, id="TD-39"),
+        pytest.param(100.01, "KARGOBEDAVA", 100.01, id="TD-40"),
+        # INDIRIM10 eşiği 200
+        pytest.param(199.98, "INDIRIM10", 239.88, id="TD-41"),
+        pytest.param(199.99, "INDIRIM10", 239.89, id="TD-42"),
+        pytest.param(200.00, "INDIRIM10", 219.90, id="TD-43"),
+        pytest.param(200.01, "INDIRIM10", 219.91, id="TD-44"),
+        # 50TL eşiği 300
+        pytest.param(299.98, "50TL", 339.88, id="TD-45"),
+        pytest.param(299.99, "50TL", 339.89, id="TD-46"),
+        pytest.param(300.00, "50TL", 289.90, id="TD-47"),
+        pytest.param(300.01, "50TL", 289.91, id="TD-48"),
+        # Kargo eşiği 500, kuponsuz
+        pytest.param(499.98, None, 539.88, id="TD-49"),
+        pytest.param(499.99, None, 539.89, id="TD-50"),
+        pytest.param(500.00, None, 500.00, id="TD-51"),
+        pytest.param(500.01, None, 500.01, id="TD-52"),
+        # Kargo eşiği 500, INDIRIM10 ile (kargo indirim ÖNCESİ ara toplama göre, G4)
+        pytest.param(499.98, "INDIRIM10", 489.88, id="TD-53"),
+        pytest.param(499.99, "INDIRIM10", 489.89, id="TD-54"),
+        pytest.param(500.00, "INDIRIM10", 450.00, id="TD-55"),
+        pytest.param(500.01, "INDIRIM10", 450.01, id="TD-56"),
+    ])
+    def test_bva_ara_toplam_esikleri(ara, kupon, beklenen):
+        """TD-37 – TD-56 / G3, G4, G5: ara toplam eşikleri 100, 200, 300, 500 (tek ürün, adet 1)."""
+>       dogrula([(ara, 1)], kupon, beklenen)
+
+tests/test_sepet.py:156: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(500.01, 1)], kupon = 'INDIRIM10', beklenen = 450.01
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+            with pytest.raises(ValueError):
+                sepet_toplami(urunler, kupon)
+        else:
+>           assert sepet_toplami(urunler, kupon) == beklenen
+E           AssertionError: assert 489.91 == 450.01
+E            +  where 489.91 = sepet_toplami([(500.01, 1)], 'INDIRIM10')
+
+tests/test_sepet.py:45: AssertionError
+______________________ test_karar_tablosu_2_kargo[TD-66] _______________________
+
+urunler = [(250.0, 2)], kupon = 'INDIRIM10', beklenen = 450.0
+
+    @pytest.mark.parametrize("urunler, kupon, beklenen", [
+        pytest.param([(300.0, 2)], None, 600.00, id="TD-65"),                  # KT2-K1 / S1
+        pytest.param([(250.0, 2)], "INDIRIM10", 450.00, id="TD-66"),           # KT2-K1 / S3
+        pytest.param([(260.0, 2)], "50TL", 470.00, id="TD-67"),                # KT2-K1 / S3
+        pytest.param([(550.0, 1)], "KARGOBEDAVA", 550.00, id="TD-68"),         # KT2-K1 / S5
+        pytest.param([(150.0, 2)], None, 339.90, id="TD-69"),                  # KT2-K2 / S7
+        pytest.param([(45.0, 2)], None, 129.90, id="TD-70"),                   # KT2-K2 / S8
+        pytest.param([(120.0, 4)], "INDIRIM10", 471.90, id="TD-71"),           # KT2-K2 / S9
+        pytest.param([(160.0, 3)], "50TL", 469.90, id="TD-72"),                # KT2-K2 / S9
+        pytest.param([(30.0, 3)], "INDIRIM10", 129.90, id="TD-73"),            # KT2-K2 / S10
+        pytest.param([(120.0, 2)], "KARGOBEDAVA", 240.00, id="TD-74"),         # KT2-K3 / S11
+        pytest.param([(30.0, 3)], "KARGOBEDAVA", 129.90, id="TD-75"),          # KT2-K4 / S12
+    ])
+    def test_karar_tablosu_2_kargo(urunler, kupon, beklenen):
+        """TD-65 – TD-75 / G3, G4, G5: Karar tablosu 2'nin uygulanabilir 9 sütununun tamamı."""
+>       dogrula(urunler, kupon, beklenen)
+
+tests/test_sepet.py:197: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(250.0, 2)], kupon = 'INDIRIM10', beklenen = 450.0
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+            with pytest.raises(ValueError):
+                sepet_toplami(urunler, kupon)
+        else:
+>           assert sepet_toplami(urunler, kupon) == beklenen
+E           AssertionError: assert 489.9 == 450.0
+E            +  where 489.9 = sepet_toplami([(250.0, 2)], 'INDIRIM10')
+
+tests/test_sepet.py:45: AssertionError
+______________________ test_karar_tablosu_2_kargo[TD-67] _______________________
+
+urunler = [(260.0, 2)], kupon = '50TL', beklenen = 470.0
+
+    @pytest.mark.parametrize("urunler, kupon, beklenen", [
+        pytest.param([(300.0, 2)], None, 600.00, id="TD-65"),                  # KT2-K1 / S1
+        pytest.param([(250.0, 2)], "INDIRIM10", 450.00, id="TD-66"),           # KT2-K1 / S3
+        pytest.param([(260.0, 2)], "50TL", 470.00, id="TD-67"),                # KT2-K1 / S3
+        pytest.param([(550.0, 1)], "KARGOBEDAVA", 550.00, id="TD-68"),         # KT2-K1 / S5
+        pytest.param([(150.0, 2)], None, 339.90, id="TD-69"),                  # KT2-K2 / S7
+        pytest.param([(45.0, 2)], None, 129.90, id="TD-70"),                   # KT2-K2 / S8
+        pytest.param([(120.0, 4)], "INDIRIM10", 471.90, id="TD-71"),           # KT2-K2 / S9
+        pytest.param([(160.0, 3)], "50TL", 469.90, id="TD-72"),                # KT2-K2 / S9
+        pytest.param([(30.0, 3)], "INDIRIM10", 129.90, id="TD-73"),            # KT2-K2 / S10
+        pytest.param([(120.0, 2)], "KARGOBEDAVA", 240.00, id="TD-74"),         # KT2-K3 / S11
+        pytest.param([(30.0, 3)], "KARGOBEDAVA", 129.90, id="TD-75"),          # KT2-K4 / S12
+    ])
+    def test_karar_tablosu_2_kargo(urunler, kupon, beklenen):
+        """TD-65 – TD-75 / G3, G4, G5: Karar tablosu 2'nin uygulanabilir 9 sütununun tamamı."""
+>       dogrula(urunler, kupon, beklenen)
+
+tests/test_sepet.py:197: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(260.0, 2)], kupon = '50TL', beklenen = 470.0
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+            with pytest.raises(ValueError):
+                sepet_toplami(urunler, kupon)
+        else:
+>           assert sepet_toplami(urunler, kupon) == beklenen
+E           AssertionError: assert 509.9 == 470.0
+E            +  where 509.9 = sepet_toplami([(260.0, 2)], '50TL')
+
+tests/test_sepet.py:45: AssertionError
+______________________ test_beyaz_kutu_ek_testler[TD-B04] ______________________
+
+urunler = [(250.0, 1)], kupon = ' INDIRIM10 ', beklenen = <class 'ValueError'>
+
+    @pytest.mark.parametrize("urunler, kupon, beklenen", [
+        # Satır 15'teki bileşik koşulun alt koşulları: tam sayı fiyat (B3) ve mantıksal değer.
+        pytest.param([(100, 2)], None, 239.90, id="TD-B01"),
+        pytest.param([(True, 5)], None, VE, id="TD-B02"),
+        # Satır 17'deki bileşik koşulun "mantıksal değer" alt koşulu.
+        pytest.param([(50.0, True)], None, VE, id="TD-B03"),
+        # Satır 24: kupon.strip() — baştaki/sondaki boşluk silinip kupon kabul ediliyor mu?
+        pytest.param([(250.0, 1)], " INDIRIM10 ", VE, id="TD-B04"),
+        # Satır 11-19 döngüsü: geçerli ürünün ARDINDAN gelen geçersiz ürün de yakalanmalı.
+        pytest.param([(50.0, 2), (-1.0, 1)], None, VE, id="TD-B05"),
+    ])
+    def test_beyaz_kutu_ek_testler(urunler, kupon, beklenen):
+        """TD-B01 – TD-B05 / G1, G3: dal kapsamasının ölçmediği bileşik koşul ve döngü durumları."""
+>       dogrula(urunler, kupon, beklenen)
+
+tests/test_sepet.py:218: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+urunler = [(250.0, 1)], kupon = ' INDIRIM10 ', beklenen = <class 'ValueError'>
+
+    def dogrula(urunler, kupon, beklenen):
+        """Ortak doğrulama: beklenen VE ise ValueError, değilse tam sayısal eşitlik aranır.
+    
+        Neden `==` (pytest.approx değil)? G5 sonucun 2 ondalığa yuvarlanmasını şart koşuyor.
+        Sistem doğru yuvarlarsa round(x, 2) sonucu, 139.90 gibi bir sabitle bire bir eşit olur.
+        pytest.approx kullansaydık yuvarlama hiç yapılmasa da (ör. 139.8999999) test geçerdi ve
+        G5'teki olası bir hata gizlenirdi.
+    
+        Neden pytest.raises(ValueError)? Gereksinim "tüm geçersiz girdiler için ValueError"
+        diyor. Sistem başka bir hata (TypeError, AttributeError) fırlatırsa bu da gereksinime
+        aykırıdır; pytest.raises(ValueError) başka tür hatayı yakalamaz ve test başarısız olur.
+        """
+        if beklenen is VE:
+>           with pytest.raises(ValueError):
+E           Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_sepet.py:42: Failed
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-20] - Failed: DID...
+FAILED tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-22] - AttributeEr...
+FAILED tests/test_sepet.py::test_bva_birim_fiyat[TD-26] - Failed: DID NOT RAI...
+FAILED tests/test_sepet.py::test_bva_adet[TD-30] - Failed: DID NOT RAISE <cla...
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-43] - AssertionEr...
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-55] - AssertionEr...
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-56] - AssertionEr...
+FAILED tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-66] - AssertionErro...
+FAILED tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-67] - AssertionErro...
+FAILED tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B04] - Failed: DID ...
+======================== 10 failed, 76 passed in 0.14s =========================

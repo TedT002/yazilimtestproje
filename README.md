@@ -120,8 +120,11 @@ Gereksinim (G3) → Test koşulu (TK-07) → Test durumu (TD-21) → pytest test
 ├── tests/                 # pytest testleri (test_sepet.py)
 ├── docs/                  # rapor bileşenleri + ödev yönergesi
 ├── kapsama/               # coverage HTML çıktısı
-└── kanitlar/              # yürütme / hata kanıtı (terminal çıktısı, ekran görüntüsü)
+├── kanitlar/              # yürütme / hata kanıtı (terminal çıktısı, ekran görüntüsü)
+└── teslim/                # rapor derleme ve .zip paketleme betikleri (pakete girmez)
 ```
+
+Teslim .zip içeriği: rapor.pdf, conftest.py, sistemler/, tests/, kapsama/htmlcov/, kanitlar/.
 
 ---
 
@@ -142,6 +145,14 @@ coverage html -d kapsama/htmlcov
 ```
 
 `coverage report -m` çıktısında `Missing` kapsanmayan satırları, `BrPart` kısmen kapsanan dalları gösterir.
+
+Rapor ve teslim paketi (python-markdown ve PDF için Chromium/Chrome gerekir):
+
+```bash
+pip install markdown
+python3 teslim/rapor_derle.py     # docs/01–07 -> teslim/rapor.md, rapor.html, rapor.pdf
+python3 teslim/paket_hazirla.py   # teslim/GrupF_Sistem6.zip; açıp pytest ile doğrular (10 başarısız, 76 geçti)
+```
 
 ---
 

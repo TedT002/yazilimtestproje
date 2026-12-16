@@ -17,3 +17,8 @@ venv/
 
 # Derlenen teslim paketi
 *.zip
+
+# teslim/ altında üretilen çıktılar (betiklerle yeniden üretilir)
+teslim/rapor.md
+teslim/rapor.html
+teslim/rapor.pdf

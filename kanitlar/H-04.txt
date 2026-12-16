@@ -1,0 +1,24 @@
+# H-04 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(1.0, 0)], None))"
+39.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(1.0, 1)], None))"
+40.9
+
+$ python3 -m pytest "tests/test_sepet.py::test_bva_adet[TD-30]" -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________________ test_bva_adet[TD-30] _____________________________
+tests/test_sepet.py:124: in test_bva_adet
+    dogrula([(1.0, adet)], None, beklenen)
+tests/test_sepet.py:42: in dogrula
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_bva_adet[TD-30] - Failed: DID NOT RAISE Valu...
+1 failed in 0.03s

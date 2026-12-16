@@ -1,0 +1,27 @@
+# H-02 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(200.0, 1)], 'INDIRIM10'))"
+239.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(200.01, 1)], 'INDIRIM10'))"
+219.91
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(199.99, 1)], 'INDIRIM10'))"
+239.89
+
+$ python3 -m pytest "tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-43]" -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_bva_ara_toplam_esikleri[TD-43] ______________________
+tests/test_sepet.py:156: in test_bva_ara_toplam_esikleri
+    dogrula([(ara, 1)], kupon, beklenen)
+tests/test_sepet.py:45: in dogrula
+    assert sepet_toplami(urunler, kupon) == beklenen
+E   AssertionError: assert 239.9 == 219.9
+E    +  where 239.9 = sepet_toplami([(200.0, 1)], 'INDIRIM10')
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-43] - AssertionEr...
+1 failed in 0.03s

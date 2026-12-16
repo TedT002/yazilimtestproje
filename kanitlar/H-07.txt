@@ -1,0 +1,17 @@
+# H-07 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(float('nan'), 1)], None))"
+nan
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(float('inf'), 1)], None))"
+inf
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(float('-inf'), 1)], None))"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "./sistemler/sepet.py", line 16, in sepet_toplami
+    raise ValueError("Birim fiyat 0'dan büyük olmalıdır")
+ValueError: Birim fiyat 0'dan büyük olmalıdır

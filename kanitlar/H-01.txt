@@ -1,0 +1,57 @@
+# H-01 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(500.0, 1)], 'INDIRIM10'))"
+489.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(550.0, 1)], 'INDIRIM10'))"
+534.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(520.0, 1)], '50TL'))"
+509.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(500.0, 1)], None))"
+500.0
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(600.0, 1)], 'INDIRIM10'))"
+540.0
+
+$ python3 -m pytest "tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-55]" "tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-56]" "tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-66]" "tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-67]" -q --tb=short
+FFFF                                                                     [100%]
+=================================== FAILURES ===================================
+_____________________ test_bva_ara_toplam_esikleri[TD-55] ______________________
+tests/test_sepet.py:156: in test_bva_ara_toplam_esikleri
+    dogrula([(ara, 1)], kupon, beklenen)
+tests/test_sepet.py:45: in dogrula
+    assert sepet_toplami(urunler, kupon) == beklenen
+E   AssertionError: assert 489.9 == 450.0
+E    +  where 489.9 = sepet_toplami([(500.0, 1)], 'INDIRIM10')
+_____________________ test_bva_ara_toplam_esikleri[TD-56] ______________________
+tests/test_sepet.py:156: in test_bva_ara_toplam_esikleri
+    dogrula([(ara, 1)], kupon, beklenen)
+tests/test_sepet.py:45: in dogrula
+    assert sepet_toplami(urunler, kupon) == beklenen
+E   AssertionError: assert 489.91 == 450.01
+E    +  where 489.91 = sepet_toplami([(500.01, 1)], 'INDIRIM10')
+______________________ test_karar_tablosu_2_kargo[TD-66] _______________________
+tests/test_sepet.py:197: in test_karar_tablosu_2_kargo
+    dogrula(urunler, kupon, beklenen)
+tests/test_sepet.py:45: in dogrula
+    assert sepet_toplami(urunler, kupon) == beklenen
+E   AssertionError: assert 489.9 == 450.0
+E    +  where 489.9 = sepet_toplami([(250.0, 2)], 'INDIRIM10')
+______________________ test_karar_tablosu_2_kargo[TD-67] _______________________
+tests/test_sepet.py:197: in test_karar_tablosu_2_kargo
+    dogrula(urunler, kupon, beklenen)
+tests/test_sepet.py:45: in dogrula
+    assert sepet_toplami(urunler, kupon) == beklenen
+E   AssertionError: assert 509.9 == 470.0
+E    +  where 509.9 = sepet_toplami([(260.0, 2)], '50TL')
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-55] - AssertionEr...
+FAILED tests/test_sepet.py::test_bva_ara_toplam_esikleri[TD-56] - AssertionEr...
+FAILED tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-66] - AssertionErro...
+FAILED tests/test_sepet.py::test_karar_tablosu_2_kargo[TD-67] - AssertionErro...
+4 failed in 0.05s

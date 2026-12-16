@@ -1,0 +1,22 @@
+# H-09 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(0.1, 1)] * 1000, 'KARGOBEDAVA'))"
+139.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sum([0.1] * 1000))"
+100.0
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(100.0, 1)], 'KARGOBEDAVA'))"
+100.0
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sum([0.1] * 3000))"
+300.0
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(0.1, 1)] * 3000, '50TL'))"
+339.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(300.0, 1)], '50TL'))"
+289.9

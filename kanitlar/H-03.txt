@@ -1,0 +1,27 @@
+# H-03 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(0.0, 1)], None))"
+39.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(0, 1)], None))"
+39.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(0.01, 1)], None))"
+39.91
+
+$ python3 -m pytest "tests/test_sepet.py::test_bva_birim_fiyat[TD-26]" -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_________________________ test_bva_birim_fiyat[TD-26] __________________________
+tests/test_sepet.py:109: in test_bva_birim_fiyat
+    dogrula([(fiyat, 1)], None, beklenen)
+tests/test_sepet.py:42: in dogrula
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_bva_birim_fiyat[TD-26] - Failed: DID NOT RAI...
+1 failed in 0.03s

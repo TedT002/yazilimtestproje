@@ -1,0 +1,40 @@
+# H-05 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], 'indirim10'))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(350.0, 1)], '50tl'))"
+339.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(150.0, 1)], 'kargobedava'))"
+150.0
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], 'Indirim10'))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], 'ındirim10'))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], 'INDIRIM20'))"
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "./sistemler/sepet.py", line 38, in sepet_toplami
+    raise ValueError("Geçersiz kupon")
+ValueError: Geçersiz kupon
+
+$ python3 -m pytest "tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-20]" -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_denklik_gecersiz_paylar[TD-20] ______________________
+tests/test_sepet.py:85: in test_denklik_gecersiz_paylar
+    dogrula(urunler, kupon, VE)
+tests/test_sepet.py:42: in dogrula
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_denklik_gecersiz_paylar[TD-20] - Failed: DID...
+1 failed in 0.03s

@@ -1,0 +1,30 @@
+# H-08 yeniden üretme kanıtı
+# Tarih: 2026-12-01
+# Ortam: Python 3.12.13, Linux
+# Komutlar proje kökünden çalıştırılmıştır; çıktı düzenlenmemiştir.
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], ' INDIRIM10 '))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], '\tINDIRIM10\n'))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], 'INDIRIM10'))"
+264.9
+
+$ python3 -c "import sys; sys.path.insert(0,'sistemler'); from sepet import sepet_toplami; print(sepet_toplami([(250.0, 1)], None))"
+289.9
+
+$ python3 -m pytest "tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B04]" -q --tb=short
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______________________ test_beyaz_kutu_ek_testler[TD-B04] ______________________
+tests/test_sepet.py:218: in test_beyaz_kutu_ek_testler
+    dogrula(urunler, kupon, beklenen)
+tests/test_sepet.py:42: in dogrula
+    with pytest.raises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+E   Failed: DID NOT RAISE ValueError
+=========================== short test summary info ============================
+FAILED tests/test_sepet.py::test_beyaz_kutu_ek_testler[TD-B04] - Failed: DID ...
+1 failed in 0.03s

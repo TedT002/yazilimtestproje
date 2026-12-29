@@ -43,8 +43,8 @@ Aşağıdaki bütün beklenen sonuçlar, değiştirilmiş gereksinime göre ayr�
 
 #### S1. INDIRIM10 eşiği 200 TL → 250 TL
 
-- Etkilenen: G3, TK-09 ("sınır 250"), DP-T3 ikiye bölünür: 200–249,99 ve 250–299,99.
-- KT1: C2'ye 250 sınırı eklenir. Ara toplam aralıkları 5 olur (< 100, 100–199,99, 200–249,99, 250–299,99, ≥ 300), tam tablo 5 × 5 = 25 sütun. Sadeleştirmede KT1-K3 "< 250", KT1-K4 "≥ 250" olur; kural sayısı yine 8.
+- Etkilenen: G3, TK-09 ("sınır 250"), DP-T2/T3 sınırı 200'den 250'ye kayar: 100–249,99 ve 250–299,99.
+- KT1: C2'deki 200 sınırı 250'ye kayar, çünkü 200 yalnızca INDIRIM10'dan geliyordu. Aralıklar yine 4'tür (< 100, 100–249,99, 250–299,99, ≥ 300), tam tablo 20 sütun kalır. Sadeleştirmede KT1-K3 "< 250", KT1-K4 "≥ 250" olur; kural sayısı yine 8.
 - Beklenen sonucu değişen TD'ler: TD-43 219.90 → 239.90, TD-44 219.91 → 239.91 (200 artık indirim için yetmez).
 - Eski TD-41 – TD-44 artık sınır testi değil, "indirim yok" payının temsilcisi olur.
 - TD-02 (ara 250) değişmez ama artık tam sınır değerindedir.
@@ -152,7 +152,8 @@ Aşağıdaki bütün beklenen sonuçlar, değiştirilmiş gereksinime göre ayr�
 
 #### S8. 50TL kuponunun minimumu 300 TL → 250 TL
 
-- Etkilenen: G3, TK-10 ("sınır 250"). KT1'de 50TL için 250 aralık sınırı eklenir; KT1-K5 "< 250", KT1-K6 "≥ 250".
+- Etkilenen: G3, TK-10 ("sınır 250"), DP-T3/T4 sınırı 300'den 250'ye kayar: 200–249,99 ve 250–499,99.
+- KT1: C2'deki 300 sınırı 250'ye kayar, çünkü 300 yalnızca 50TL'den geliyordu. Tam tablo 20 sütun, kural sayısı 8 kalır; KT1-K5 "< 250", KT1-K6 "≥ 250" olur.
 - Beklenen sonucu değişen TD'ler: TD-45 339.88 → 289.88, TD-46 339.89 → 289.89, TD-61 (ara 250) 289.90 → 239.90.
 - Yeni BVA (kupon `"50TL"`):
 

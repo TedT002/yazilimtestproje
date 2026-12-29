@@ -6,7 +6,7 @@ Amacımız kodu düzeltmek değil; kodu gereksinimlere göre sistematik olarak t
 
 > Ödev yönergesi: [`docs/odev_yonergesi.pdf`](docs/odev_yonergesi.pdf)
 >
-> Sunum: [9. Sunum ve canlı gösterim](#9-sunum-ve-canlı-gösterim)
+> Çalışmanın özeti ve bulgular: [9. Proje sunumu](#9-proje-sunumu)
 
 ---
 
@@ -43,7 +43,6 @@ Sistemimiz durum içermediği için durum geçiş testi yerine iki ayrı kural g
 | Test yöneticisi | @lilahoshi | Risk analizi, keşif testi, hata raporları, raporun derlenmesi | `test-yoneticisi` |
 
 > Her rolün ayrıntılı görev listesi için bkz. [8. Görev dağılımı](#8-görev-dağılımı-kim-ne-yapacak).
-> Savunmada her soru her üyeye sorulabilir; herkes tüm bölümleri anlamalı.
 
 ---
 
@@ -73,7 +72,7 @@ Bileşen dokümanları Markdown olarak yazılır, 4. haftada `rapor.pdf` olarak 
 | 1 | Gereksinimleri numaralandırma, belirsizlikler, test koşulları, risk analizi taslağı | `Hafta 1` |
 | 2 | Kara kutu test tasarımı (denklik payları, BVA, 2 karar tablosu) | `Hafta 2` |
 | 3 | pytest testleri, kapsama ölçümü, keşif testi, kullanıcı hikâyesi, hata raporları | `Hafta 3` |
-| 4 | Değerlendirme, rapor.pdf, .zip paketi, 15 dk sunum | `Hafta 4` |
+| 4 | Değerlendirme, rapor.pdf, .zip paketi, sunum | `Hafta 4` |
 
 ### Yöntem (her test durumunun yolculuğu)
 
@@ -179,7 +178,7 @@ Görevi, kodun içine bakmadan yalnızca G1–G5 gereksinimlerinden test durumla
 - #6 Karar tablosu 1 (kupon ve indirim): koşulları ve eylemleri belirlemek, önce tam tabloyu sonra sadeleştirilmiş tabloyu çıkarmak, hangi sütunların neden birleştirildiğini açıklamak.
 - #7 Karar tablosu 2 (kargo): aynı adımlar kargo kuralları için.
 - Çıkan test durumlarını (TD-xx) beyaz kutu sorumlusuna pytest'e çevrilmesi için iletmek.
-- #18 Testler çalıştıktan sonra değerlendirmedeki kara kutu katkı tablosunu doldurmak (→ `docs/07_hata_raporlari.md` 7.2.1); canlı görev, sunum ve savunma için hazırlanmak (→ `docs/hazirlik_kara_kutu.md`, rapora girmez).
+- #18 Testler çalıştıktan sonra değerlendirmedeki kara kutu katkı tablosunu doldurmak (→ `docs/07_hata_raporlari.md` 7.2.1).
 
 ### Beyaz kutu ve otomasyon sorumlusu — @elanur-kilic
 
@@ -203,28 +202,24 @@ Görevi, çalışmanın çerçevesini çizmek, riskleri ve keşif testini yönet
 ### Hepimiz
 
 - #13 Değerlendirme bölümü (hangi teknik hangi hatayı buldu, ne işe yaradı) ve yapay zekâ kullanım beyanı.
-- #15 15 dakikalık sunumu hazırlamak ve canlı görev provası yapmak. Savunmada her soru her üyeye sorulabileceği için herkes diğer rollerin bölümlerini de okuyup anlamalı.
+- #15 Sunumu hazırlamak.
 
 ---
 
-## 9. Sunum ve canlı gösterim
+## 9. Proje sunumu
 
-Sunum bu bölüm üzerinden, yukarıdan aşağıya anlatılır. Toplam süre 15 dakikadır.
+| Bölüm | Sorumlu |
+|---|---|
+| [9.1 Ürün tanıtımı](#91-ürün-tanıtımı) | @TedT002 |
+| [9.2 Kara kutu testleri](#92-kara-kutu-testleri) | @TedT002 |
+| [9.3 Beyaz kutu testleri ve otomasyon](#93-beyaz-kutu-testleri-ve-otomasyon) | @elanur-kilic |
+| [9.4 Risk analizi, keşif testi ve hata raporları](#94-risk-analizi-keşif-testi-ve-hata-raporları) | @lilahoshi |
+| [9.5 Gereksinim değişikliğinin etkisi](#95-gereksinim-değişikliğinin-etkisi) | Ortak |
+| [9.6 Testlerin çalıştırılması](#96-testlerin-çalıştırılması) | Ortak |
 
-| Süre | Bölüm | Konuşmacı |
-|---|---|---|
-| 0:00–0:30 | [9.1 Ürün tanıtımı](#91-ürün-tanıtımı) | @TedT002 |
-| 0:30–2:00 | [9.2 Kara kutu](#92-kara-kutu) | @TedT002 |
-| 2:00–4:00 | [9.3 Beyaz kutu ve otomasyon](#93-beyaz-kutu-ve-otomasyon) | @elanur-kilic |
-| 4:00–6:00 | [9.4 Test yöneticisi](#94-test-yöneticisi) | @lilahoshi |
-| 6:00–10:00 | [9.5 Canlı görev](#95-canlı-görev) | Seçilen üye |
-| 10:00–15:00 | [9.6 Soru-cevap için komutlar](#96-soru-cevap-için-komutlar) | Herkes |
-
-Özet: 75 kara kutu + 5 beyaz kutu testi, 10'u başarısız; keşif testiyle birlikte toplam 9 hata raporu.
+Sonuç: 75 kara kutu ve 5 beyaz kutu testi yazıldı, 10'u başarısız oldu. Keşif testiyle birlikte toplam 9 hata raporlandı.
 
 ### 9.1 Ürün tanıtımı
-
-Konuşmacı: @TedT002
 
 `sepet_toplami`, bir alışveriş sepetinin ödenecek toplamını hesaplar: ürünleri toplar, kuponu uygular, kargoyu ekler.
 
@@ -240,9 +235,9 @@ Konuşmacı: @TedT002
 - Geçersiz her girdi `ValueError` vermelidir.
 - Kodu düzeltmedik. Beklenen sonucu gereksinimlerden çıkardık, kodun verdiği sonuçla karşılaştırdık.
 
-### 9.2 Kara kutu
+### 9.2 Kara kutu testleri
 
-Konuşmacı: @TedT002 · Ayrıntı: [`docs/02_kara_kutu.md`](docs/02_kara_kutu.md)
+Ayrıntı: [`docs/02_kara_kutu.md`](docs/02_kara_kutu.md)
 
 | Teknik | Ne yaptık? | Test | Bulunan hatalar |
 |---|---|---|---|
@@ -264,19 +259,19 @@ Bir değer (TD-08) hem denklik payı hem BVA'da sayılır; toplam 75 test durumu
 | 200,01 | 219,91 | 219,91 |
 
 3. Karar tablosu 2: kargo indirimden önceki tutara bakmalı. 500 TL ve `INDIRIM10` için beklenen 450,00, gerçekleşen 489,90 (H-01). Birleştirilen sütunları da ayrı test ettiğimiz için bu tabloda yakalandı.
-4. İşe yaramayanlar: karar tablosu 1 hata bulmadı, çünkü seçilen değerler eşikten uzaktı. 3 değerli BVA'nın 17 ek değeri yeni hata getirmedi. Boşluklu kupon modelimizde hiç yoktu.
+4. Hata bulmayan teknikler: karar tablosu 1 hata bulmadı, çünkü seçilen değerler eşikten uzaktı. 3 değerli BVA'nın 17 ek değeri yeni hata getirmedi. Boşluklu kupon modelimizde hiç yoktu.
 
-Canlı gösterim:
+H-02'yi gösteren test:
 
 ```bash
 python3 -m pytest tests/ -q --tb=short -k "TD-43"
 ```
 
-Ekranda `assert 239.9 == 219.9` görünür: solda kodun sonucu, sağda gereksinimin beklediği sonuç.
+Çıktıda `assert 239.9 == 219.9` görünür: solda kodun sonucu, sağda gereksinimin beklediği sonuç.
 
-### 9.3 Beyaz kutu ve otomasyon
+### 9.3 Beyaz kutu testleri ve otomasyon
 
-Konuşmacı: @elanur-kilic · Ayrıntı: [`docs/03_beyaz_kutu.md`](docs/03_beyaz_kutu.md)
+Ayrıntı: [`docs/03_beyaz_kutu.md`](docs/03_beyaz_kutu.md)
 
 | Çalıştırma | Test | Geçen | Başarısız | İfade kapsaması | Dal kapsaması |
 |---|---|---|---|---|---|
@@ -287,10 +282,10 @@ Konuşmacı: @elanur-kilic · Ayrıntı: [`docs/03_beyaz_kutu.md`](docs/03_beyaz
 1. Kara kutu test durumlarını pytest'e çevirdik. Her testin kimliği TD numarasıdır; rapordaki tabloyla birebir eşleşir.
 2. Başarısız testleri silmedik ve `xfail` ile gizlemedik, çünkü her biri hata kanıtıdır. Sonuçları `==` ile karşılaştırdık; `approx` yuvarlama hatasını gizleyebilirdi.
 3. İlk ölçümde dal kapsaması zaten %100'dü. Kodu okuyup dal kapsamasının göstermediği yerler için 5 test daha yazdık. TD-B04 yeni bir hata buldu: `" INDIRIM10 "` boşluklarına rağmen kabul ediliyor (H-08).
-4. Ana ders: yalnızca geçen 13 testle de %100 dal kapsamasına ulaşılıyor. Kapsama kodun çalıştığını gösterir, sonucun doğru olduğunu göstermez.
-5. İşe yaramayan: dal kapsaması ölçümünün kendisi hiçbir hata bulmadı.
+4. Yalnızca geçen 13 testle de %100 dal kapsamasına ulaşılıyor. Kapsama kodun çalıştığını gösterir, sonucun doğru olduğunu göstermez.
+5. Dal kapsaması ölçümünün kendisi hata bulmadı.
 
-Canlı gösterim (kapsama ölçümü, ardından tarayıcıda `kapsama/htmlcov/index.html`):
+Kapsama ölçümü (HTML raporu: `kapsama/htmlcov/index.html`):
 
 ```bash
 python3 -m coverage run --branch --include=sistemler/sepet.py -m pytest tests/ -q --tb=no
@@ -299,9 +294,9 @@ python3 -m coverage report -m
 
 13 testlik ölçümün kanıtı: [`kanitlar/03`](kanitlar/03_pytest_altkume_yalniz_gecen_13_test.txt) ve [`kanitlar/04`](kanitlar/04_coverage_altkume_yuzde_100_dal.txt).
 
-### 9.4 Test yöneticisi
+### 9.4 Risk analizi, keşif testi ve hata raporları
 
-Konuşmacı: @lilahoshi · Ayrıntı: [`docs/06_risk_analizi.md`](docs/06_risk_analizi.md), [`docs/04_kesif_testi.md`](docs/04_kesif_testi.md), [`docs/05_kullanici_hikayesi.md`](docs/05_kullanici_hikayesi.md), [`docs/07_hata_raporlari.md`](docs/07_hata_raporlari.md)
+Ayrıntı: [`docs/06_risk_analizi.md`](docs/06_risk_analizi.md), [`docs/04_kesif_testi.md`](docs/04_kesif_testi.md), [`docs/05_kullanici_hikayesi.md`](docs/05_kullanici_hikayesi.md), [`docs/07_hata_raporlari.md`](docs/07_hata_raporlari.md)
 
 Risk analizi:
 
@@ -332,15 +327,13 @@ Hata raporları:
 | H-08 Kupondaki boşluklar kırpılıyor | Düşük | `ValueError` → 264,90 | Beyaz kutu ek testi |
 | H-09 Çok satırlı sepette kayan nokta birikimi | Düşük | 100,00 → 139,90 | Keşif |
 
-Keşif testi H-01 – H-06 ve H-08'i de gördü; tabloda ilk bulan teknik yazılıdır.
+H-01 – H-06 ve H-08 keşif testinde de gözlendi.
 
-4. Bir dahaki sefere: kupon yazım farklarını ve `NaN` gibi değerleri kara kutu modeline baştan ekler, belirsizlikleri ürün sahibine erken sorardık.
+Çıkarılan ders: kupon yazım farkları ve `NaN` gibi değerler kara kutu modeline baştan eklenmeli, belirsizlikler ürün sahibine erken sorulmalıdır.
 
-Canlı gösterim: 9.6'daki Python örneklerinden H-07 ve H-09.
+### 9.5 Gereksinim değişikliğinin etkisi
 
-### 9.5 Canlı görev
-
-Öğretim elemanı bir gereksinimi değiştirir. Kod değiştirilmez; etkilenenler şu sırayla anlatılır:
+Bir gereksinim değiştiğinde test tasarımına etkisi şu sırayla incelenir:
 
 1. Gereksinim: hangi G değişti, başka bir G'yi etkiliyor mu?
 2. Test koşulu: hangi TK'nin metni değişir?
@@ -349,7 +342,7 @@ Canlı gösterim: 9.6'daki Python örneklerinden H-07 ve H-09.
 5. Karar tablosu: aralıklar ve sütun sayısı değişir mi?
 6. Test durumları: hangi TD'nin beklenen sonucu değişir, hangi yeni TD eklenir?
 
-| Örnek değişiklik | Yeni sınırlar (3 değerli) | Beklenen sonucu değişen TD'ler |
+| Değişiklik | Yeni sınırlar (3 değerli) | Beklenen sonucu değişen TD'ler |
 |---|---|---|
 | `INDIRIM10` eşiği 200 → 250 | 249,98 / 249,99 / 250,00 / 250,01 | TD-43, TD-44 |
 | `50TL` eşiği 300 → 250 | 249,98 / 249,99 / 250,00 / 250,01 | TD-45, TD-46, TD-61 |
@@ -357,11 +350,9 @@ Canlı gösterim: 9.6'daki Python örneklerinden H-07 ve H-09.
 | Adet üst sınırı 99 → 50 | 49 / 50 / 51 / 52 | TD-33, TD-34 |
 | Kargo indirim sonrası tutara göre | İndirim sonrası 500 TL | TD-55, TD-56, TD-66, TD-67 |
 
-12 senaryonun tamamı: [`docs/hazirlik_kara_kutu.md`](docs/hazirlik_kara_kutu.md) 2.2.
+### 9.6 Testlerin çalıştırılması
 
-### 9.6 Soru-cevap için komutlar
-
-Komutlar repo kökünde çalıştırılır. Başarısız testler beklenen sonuçtur.
+Komutlar repo kökünde çalıştırılır. Başarısız testler raporlanan hataların kanıtıdır.
 
 ```bash
 # Tüm testler: 10 başarısız, 76 geçti (6'sı test_ornek.py örnek testi)
@@ -388,14 +379,3 @@ s([(200.0, 1)], 'INDIRIM10')            # H-02: 239.9, beklenen 219.90
 s([(float('nan'), 1)])                  # H-07: nan, beklenen ValueError
 s([(0.10, 1)] * 1000, 'KARGOBEDAVA')    # H-09: 139.9, beklenen 100.00
 ```
-
-Soru ve cevap notları: [kara kutu](docs/hazirlik_kara_kutu.md), [beyaz kutu](docs/hazirlik_beyaz_kutu.md), [test yöneticisi](docs/hazirlik_test_yoneticisi.md).
-
-### 9.7 Sunumdan önce
-
-- [ ] `git pull` yapıldı, tüm testler bir kez çalıştırıldı (10 başarısız, 76 geçti)
-- [ ] Bu sayfa GitHub'da açık, giriş yapılmış (repo private)
-- [ ] Terminal repo kökünde açık, yazı tipi büyütüldü
-- [ ] `kapsama/htmlcov/index.html` tarayıcıda açık
-- [ ] `rapor.pdf` bilgisayarda hazır
-- [ ] Her üye kendi hazırlık notunu ve diğer iki bölümün ana sayılarını okudu

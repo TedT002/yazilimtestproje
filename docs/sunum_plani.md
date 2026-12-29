@@ -138,7 +138,7 @@ Seçilen üye şu sırayı izler (her adım yaklaşık 40 saniye):
 5. Test durumları: Beklenen sonucu değişen TD'ler (genellikle eski eşiğin hemen üstündeki sınır TD'leri) ve izlenebilirlik tablosu.
 6. Yürütme: Değişen testler `pytest -k "TD-xx"` ile çalıştırılır; başarısız olurlarsa hata raporu mu, beklenen değer güncellemesi mi karar verilir.
 
-Örnek (S1, INDIRIM10 eşiği 200 → 250): TD-41 – TD-44 yeni değerlerle 249,98 / 249,99 / 250,00 / 250,01 olur; beklenen sonuçlar 289.88 / 289.89 / 264.90 / 264.91; DP-T3 ikiye bölünür; KT1'de C2'ye 250 sınırı eklenir. Risk yönünden: eşik değişikliği R1 kapsamındadır, bu yüzden en yüksek öncelikle yeniden test edilir.
+Örnek (S1, INDIRIM10 eşiği 200 → 250): TD-41 – TD-44 yeni değerlerle 249,98 / 249,99 / 250,00 / 250,01 olur; beklenen sonuçlar 289.88 / 289.89 / 264.90 / 264.91; DP-T2/T3 sınırı ve KT1'de C2'nin 200 sınırı 250'ye kayar; tablo 20 sütun ve 8 kural kalır. Risk yönünden: eşik değişikliği R1 kapsamındadır, bu yüzden en yüksek öncelikle yeniden test edilir.
 
 ## 4. Kontrol listesi (sunumdan önce)
 
